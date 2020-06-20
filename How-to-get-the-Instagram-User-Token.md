@@ -34,7 +34,7 @@
 
 ![9](https://i.imgur.com/qWEgLYb.png)
 
-10) Then, go to **Instagram's Web App** -> Settings -> Apps and Websites -> Tester invites (for some reason, this is _not_ available from the native app). Search for the Display Name of your app and click "Accept".
+10) Then, go to **Instagram's Web App** -> Settings -> [Apps and Websites](https://www.instagram.com/accounts/manage_access/) -> Tester invites (for some reason, this is _not_ available from the native app). Search for the Display Name of your app and click "Accept".
 
 ![10](https://i.imgur.com/fDP1vfz.png)
 

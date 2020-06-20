@@ -1,5 +1,3 @@
-# How to get the Instagram User Token
-
 1) Open the Facebook for Developers App Dashboard and create a New App.
 
 ![1](https://i.imgur.com/ZcBV17q.png)
